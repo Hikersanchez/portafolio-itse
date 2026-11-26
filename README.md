@@ -41,4 +41,4 @@ Utilicé **ChatGPT** como tutor y apoyo para planificar el diseño, organizar el
 
 ## Enlace publicado
 
-Pendiente de configurar en Vercel y agregar aquí la URL final.
+[Ver portafolio en Vercel](https://portafolio-itse.vercel.app/) — enlace compartido por el estudiante; disponibilidad pública todavía pendiente de verificación.
