@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+<title id="title">Taller 4: Cine Pantalla Grande</title>
+<desc id="desc">Portada de apoyo sobre el sistema de venta de palomitas, bebidas y boletos de cine programado en PSeInt.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10213C"/><stop offset="1" stop-color="#214C72"/></linearGradient></defs>
+<rect width="800" height="450" rx="20" fill="url(#bg)"/>
+<circle cx="734" cy="75" r="170" fill="#67E8F9" opacity=".08"/>
+<rect x="47" y="37" width="150" height="34" rx="17" fill="#67E8F9" opacity=".17"/>
+<text x="122" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#A5F3FC">TALLER 4</text>
+<text x="48" y="120" font-family="Arial,sans-serif" font-size="37" font-weight="700" fill="#FFFFFF">Cine Pantalla Grande</text>
+<text x="48" y="157" font-family="Arial,sans-serif" font-size="20" fill="#C8E6F7">PSeInt · Cálculos · Condiciones</text>
+<rect x="45" y="184" width="710" height="223" rx="17" fill="#F7FAFE"/>
+<rect x="66" y="207" width="404" height="176" rx="11" fill="#0B1B34"/>
+<circle cx="87" cy="226" r="5" fill="#FB7185"/><circle cx="103" cy="226" r="5" fill="#FBBF24"/><circle cx="119" cy="226" r="5" fill="#34D399"/>
+<text x="85" y="264" font-family="Courier New,monospace" font-size="17" fill="#A5F3FC">totalBruto &lt;- subtotal</text>
+<text x="85" y="298" font-family="Courier New,monospace" font-size="17" fill="#FFFFFF">Si totalBruto &gt;= 10</text>
+<text x="103" y="332" font-family="Courier New,monospace" font-size="17" fill="#C4F1E0">descuento &lt;- 1</text>
+<text x="85" y="361" font-family="Courier New,monospace" font-size="17" fill="#FFFFFF">FinSi</text>
+<text x="495" y="237" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#163A63">DOS PARTES</text>
+<text x="495" y="277" font-family="Arial,sans-serif" font-size="19" fill="#243E58">01  Dulcería</text>
+<text x="495" y="312" font-family="Arial,sans-serif" font-size="19" fill="#243E58">02  Taquilla</text>
+<text x="495" y="356" font-family="Arial,sans-serif" font-size="16" fill="#52677E">Código y resultados</text>
+</svg>
