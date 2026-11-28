@@ -1,44 +1,58 @@
-# Portafolio digital web: mi primera experiencia
+# Mi Portafolio Web — Hiker Antonio Sánchez Obregón
 
-Proyecto final de **HDI2000 — Habilidades Digitales** del Instituto Técnico Superior Especializado (ITSE), Panamá.
+Proyecto final de **HDI2000 — Habilidades Digitales** del Instituto Técnico Superior Especializado (ITSE), Panamá. Profesor: **Jahir Agudo**.
 
-**Estudiante:** Hiker Antonio Sánchez Obregón  
-**Profesor:** Jahir Agudo
+## Presentación
 
-## Descripción
+Soy estudiante de Ciberseguridad en el ITSE. Esta página reúne mi presentación personal, habilidades digitales, evidencias académicas, una línea de tiempo de la computación y una reflexión sobre el aprendizaje del curso.
 
-Landing page personal de una sola página para presentar mi perfil, mis habilidades digitales, una línea de tiempo de la computación y evidencias académicas de las Unidades I a V.
+**Página publicada en Vercel:** https://portafolio-itse.vercel.app/
 
 ## Tecnologías
 
-- **HTML5:** estructura semántica.
-- **Tailwind CSS v4 (Play CDN):** diseño responsive sin instalación de paquetes.
-- **JavaScript:** menú hamburguesa, año automático y botón «volver arriba».
-- **GitHub:** alojamiento del repositorio y registro de versiones.
-- **Vercel:** plataforma prevista para publicar la página; pendiente de configuración.
+- **HTML5**: estructura semántica y contenido.
+- **Tailwind CSS v4** desde el CDN indicado en la guía del curso: diseño adaptable a celulares y computadoras.
+- **JavaScript** en `js/main.js`: menú móvil, año automático y botón «volver arriba».
+- **Git y GitHub**: almacenamiento del código e historial de cambios.
+- **Vercel**: publicación del sitio desde el repositorio.
 
-## Estructura del proyecto
+## Archivos principales
 
 ```text
-index.html     Página principal
-js/main.js     Interacciones
-img/           Ilustraciones e imágenes de evidencias
-docs/          PDF de las evidencias
-README.md      Descripción del proyecto
+index.html      Página principal
+js/main.js      Interacciones de la página
+img/            Portadas y recursos visuales
+docs/           Evidencias académicas
+README.md       Descripción de este proyecto
 ```
 
-## Ejecución
+## Evidencias del curso
 
-Abrir `index.html` en el navegador con conexión a Internet para que Tailwind CSS v4 se cargue desde su CDN. Para la entrega se publicará mediante Vercel, sin comando de compilación.
+1. **Unidad I**: exposición sobre productividad y trabajo colaborativo — PDF.
+2. **Unidad II**: informe inicial de verificación de seguridad web — PDF. Las comprobaciones finales de HTTPS, acceso público y privacidad deben completarse.
+3. **Unidad III**: Taller 5, comparación de inteligencias artificiales — PDF.
+4. **Unidad III**: Taller 7, Excel y las ventas de TecnoPana — PDF.
+5. **Unidad IV**: práctica de vectores en PSeInt — PDF.
+6. **Unidad IV**: Taller 4, Cine «Pantalla Grande» — PDF.
+7. **Unidad V**: este portafolio web — enlace al repositorio GitHub y a Vercel.
 
-## Estado
+La página emplea un avatar ilustrado. La captura definitiva del propio sitio para la tarjeta de la Unidad V está pendiente de incorporación.
 
-**En desarrollo.** Todavía hay documentos provisionales, textos marcados como `[EDITAR]` y recursos por reemplazar. El repositorio sigue privado mientras se revisan los datos antes de la publicación.
+## Cómo funciona
+
+Es un sitio estático. No requiere npm, React ni una compilación local. Para visualizarlo, abre `index.html` en un navegador con conexión a Internet, ya que Tailwind se descarga desde un CDN. Los cambios publicados en la rama `main` activan despliegues automáticos en Vercel.
 
 ## Uso de inteligencia artificial
 
-Utilicé **ChatGPT** como tutor y apoyo para planificar el diseño, organizar el código HTML y JavaScript, explicar conceptos, identificar posibles problemas y preparar materiales para revisar. La información personal y las reflexiones deben ser redactadas y verificadas por mí. Los documentos académicos deben corresponder a trabajos reales de HDI2000 y se revisan antes de incorporarlos.
+Utilicé **ChatGPT** como apoyo para comprender HTML, Tailwind CSS, JavaScript, GitHub y Vercel, organizar el código y revisar errores. Las reflexiones académicas se revisan a partir de mis experiencias. La bitácora de IA se entrega por separado en PDF; sus prácticas de depuración simuladas están identificadas como tales.
 
-## Enlace publicado
+## Estado y comprobaciones pendientes
 
-[Ver portafolio en Vercel](https://portafolio-itse.vercel.app/) — enlace compartido por el estudiante; disponibilidad pública todavía pendiente de verificación.
+- La página se ha desplegado en Vercel. La accesibilidad desde una sesión ajena debe verificarse antes de la entrega.
+- El repositorio permanece **privado** durante la revisión de privacidad; la guía exige hacerlo **público** para la entrega final.
+- Revisar por completo el contenido de los PDF y los datos de terceros antes de abrir el repositorio.
+- Añadir el correo institucional a Contacto, si se autoriza su publicación.
+- Incorporar una captura actualizada del sitio en la Unidad V.
+- Terminar las comprobaciones indicadas en el informe de la Unidad II.
+
+**Entrega académica:** 30 de noviembre de 2026, según la guía de la asignatura.
