@@ -42,7 +42,7 @@ La página emplea un avatar ilustrado. La captura definitiva del propio sitio pa
 
 Es un sitio estático. No requiere npm, React ni una compilación local. Para visualizarlo, abre `index.html` en un navegador con conexión a Internet, ya que Tailwind se descarga desde un CDN. Los cambios publicados en la rama `main` activan despliegues automáticos en Vercel.
 
-## Uso de inteligencia artificial
+## Uso de IA
 
 Utilicé **ChatGPT** como apoyo para comprender HTML, Tailwind CSS, JavaScript, GitHub y Vercel, organizar el código y revisar errores. Las reflexiones académicas se revisan a partir de mis experiencias. La bitácora de IA se entrega por separado en PDF; sus prácticas de depuración simuladas están identificadas como tales.
 
