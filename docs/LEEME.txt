@@ -1,9 +1,0 @@
-UNIDAD II - VERIFICACION BASICA DE SEGURIDAD
-
-Incluye una version editable Word y PDF.
-Este documento es una REVISION INICIAL, no una certificacion de seguridad ni la comprobacion final del sitio.
-Antes de entregarlo, confirmar personalmente: HTTPS en Safari, acceso en ventana privada, apertura real de los 5 PDF, y datos privados en archivos.
-Validar y ajustar el texto de la reflexion personal.
-No publicar el repositorio hasta revisar que no haya datos sensibles.
-
-Sitio: https://portafolio-itse.vercel.app/
