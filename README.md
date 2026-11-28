@@ -51,7 +51,7 @@ Utilicé **ChatGPT** como apoyo para comprender HTML, Tailwind CSS, JavaScript, 
 - La página se ha desplegado en Vercel. La accesibilidad desde una sesión ajena debe verificarse antes de la entrega.
 - El repositorio permanece **privado** durante la revisión de privacidad; la guía exige hacerlo **público** para la entrega final.
 - Revisar por completo el contenido de los PDF y los datos de terceros antes de abrir el repositorio.
-- Añadir el correo institucional a Contacto, si se autoriza su publicación.
+- El correo institucional ya está disponible en Contacto mediante un enlace `mailto:`.
 - Incorporar una captura actualizada del sitio en la Unidad V.
 - Terminar las comprobaciones indicadas en el informe de la Unidad II.
 
