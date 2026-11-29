@@ -36,7 +36,7 @@ README.md       Descripción de este proyecto
 6. **Unidad IV**: Taller 4, Cine «Pantalla Grande» — PDF.
 7. **Unidad V**: este portafolio web — enlace al repositorio GitHub y a Vercel.
 
-La página emplea un avatar ilustrado. La captura definitiva del propio sitio para la tarjeta de la Unidad V está pendiente de incorporación.
+La página utiliza un avatar ilustrado y una captura real del Inicio como evidencia visual de la Unidad V.
 
 ## Cómo funciona
 
